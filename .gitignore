@@ -74,3 +74,6 @@ coverage.xml
 .sisyphus/
 .scratch/
 .playwright-cli/
+
+# Local lockfile: builds resolve from pyproject.toml (exclude-newer guards supply chain)
+uv.lock
